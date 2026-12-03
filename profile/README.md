@@ -2,7 +2,7 @@
 
 Tuor helps product and operations teams review the AI agent issues that customers flag. Their corrections become real-world evals and ready-to-implement fixes.
 
-[Send your first trace](https://docs.tuor.dev/getting-started) · [Website](https://tuor.dev) · [Sign in](https://app.tuor.dev)
+[Website](https://tuor.dev) · [Docs](https://docs.tuor.dev) · [Sign in](https://app.tuor.dev)
 
 ## What Tuor does
 
